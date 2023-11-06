@@ -11,7 +11,7 @@ This Halloween event on HTB consisted of a listing of retired machines picked at
 >ns1.cronos.htb
 >www.cronos.htb
 ![image](https://github.com/DOV3Y/Hack-Or-Threat2023/assets/89396131/32ae148e-5579-43b6-b658-27eb7ff24715)
-4. Targeting these parameters with basic SQL injection methods and nothing seemed to work. I went to the ol’ reliable github repo called PayloadAllTheThings, picked a random SQL authentication bypass payload, added them to both username and password fields and got in.
+4. SQLi Cheatsheet here - standard arguments for null sign in - can also use SQLi payload automation tool. 
 ' or 1=1-- - works
 ![image](https://github.com/DOV3Y/Hack-Or-Threat2023/assets/89396131/436d0e81-062b-43aa-9230-ac2c1e6f1ad1)
 5. Once in here there is ping functionality on the website but if you see how this is passed through via burp you can set the command to any you like:
